@@ -49,7 +49,11 @@ Contributed to a command guard for industrial control systems that checks whethe
 ### 🌱 Beyond the Code
 
 - 🏆 **Competitions:** 8x Hackathon Winner (ICSC, Research Hackathon) • 3x CTF Winner (NITDA, Hackcon)
-- 🤝 **Community:** I enjoy getting people building together. I organized Campfire Ogun, co-organized Daydream Lagos (100+ student builders) and serve as Technical Community Lead at KidsThatCode
+- 🤝 **Community:** I enjoy getting people building together.
+  - **[Hack Club](https://hackclub.com)**, the world's largest nonprofit movement of teenagers making cool projects, runs two game jams I've helped bring home:
+    - **[Campfire](https://campfire.hackclub.com) Ogun:** organizer
+    - **[Daydream](https://daydream.hackclub.com) Lagos:** co-organizer, with 100+ student builders
+  - **KidsThatCode:** Technical Community Lead
 
 ---
 
