@@ -14,7 +14,7 @@
 
 ---
 
-My toolbox is JavaScript, Python, React and a little TypeScript. Right now I'm picking up SQL and Flask by building with them, and I lean on AI to stretch beyond what I can write on my own. I'm passionate about secure software and open source.
+My toolbox is JavaScript, Python, React and a little TypeScript and React native. Right now I'm picking up SQL and Flask by building with them, and I lean on AI to stretch beyond what I can write on my own. I'm passionate about secure software and open source.
 
 ### 🛠️ Things I've Been Building
 
@@ -40,7 +40,7 @@ Contributed to a command guard for industrial control systems that checks whethe
 
 | | |
 | :-- | :-- |
-| **I write** | JavaScript, Python, React, a little TypeScript |
+| **I write** | JavaScript, Python, React, a little TypeScript and React native |
 | **Currently learning** | SQL and Flask |
 | **With AI assistance** | The rest of what you see in my projects |
 
