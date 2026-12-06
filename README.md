@@ -51,8 +51,8 @@ Contributed to a command guard for industrial control systems that checks whethe
 - 🏆 **Competitions:** 8x Hackathon Winner (ICSC, Research Hackathon) • 3x CTF Winner (NITDA, Hackcon)
 - 🤝 **Community:** I enjoy getting people building together.
   - **[Hack Club](https://hackclub.com)**, the world's largest nonprofit movement of teenagers making cool projects, runs two game jams I've helped bring home:
-    - **[Campfire](https://campfire.hackclub.com) Ogun:** organizer
-    - **[Daydream](https://daydream.hackclub.com) Lagos:** co-organizer, with 100+ teenage builders between the age of 13-18
+    - **[Campfire](https://campfire.hackclub.com/ogun) Ogun:** Lead organizer
+    - **[Daydream](https://daydream.hackclub.com/lagos) Lagos:** co-organizer, with 100+ teenage builders between the age of 13-18
   - **KidsThatCode:** Technical Community Lead
 
 ---
